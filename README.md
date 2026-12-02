@@ -36,6 +36,7 @@ This repository tracks notable **SaaS platforms** 🏢 and **open-source project
 | **[Brand24](https://www.brand24.com/)** | Real-time brand monitoring and social listening... | Starts at ~$99/mo | N/A | $5M Revenue |
 | **[Awario](https://www.awario.com/)** | Accessible social listening and brand monitoring... | Starts at ~$39/mo | N/A | $2M Revenue |
 | **[Keyhole](https://www.keyhole.com/)** | Social listening and analytics platform... | Starts at ~$99/mo | N/A | $1M Revenue |
+| **[Revenue Scout](https://revenuescout.ai/)** | Finds public buying conversations, shows why they fit, and drafts replies for manual review and posting. | Free; paid from USD 49/mo | 2,000 one-time welcome credits per verified customer | Not disclosed |
 
 
 ## Open-Source GitHub Projects 🌐
