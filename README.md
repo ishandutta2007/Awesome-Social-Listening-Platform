@@ -33,6 +33,7 @@ This repository tracks notable **SaaS platforms** 🏢 and **open-source project
 | **[Digimind](https://www.digimind.com/)** | Social listening and competitive intelligence... | Custom | N/A | $15M Revenue |
 | **[YouScan](https://www.youscan.com/)** | AI-powered visual and social listening... | Custom | N/A | $5M Revenue |
 | **[Mention](https://www.mention.com/)** | Real-time brand monitoring platform... | Starts at ~$41/mo | 1 alert, 1k mentions/mo | $5M Revenue |
+| **[Lead Scorer MCP](https://lead-scorer.com/mcp-server)** | Monitors public LinkedIn posts and comments, with review and prospect qualification in an OAuth-connected CRM. | Freemium; Pro from €99/mo | Free CRM and standard MCP | Not disclosed |
 | **[Brand24](https://www.brand24.com/)** | Real-time brand monitoring and social listening... | Starts at ~$99/mo | N/A | $5M Revenue |
 | **[Awario](https://www.awario.com/)** | Accessible social listening and brand monitoring... | Starts at ~$39/mo | N/A | $2M Revenue |
 | **[Keyhole](https://www.keyhole.com/)** | Social listening and analytics platform... | Starts at ~$99/mo | N/A | $1M Revenue |
